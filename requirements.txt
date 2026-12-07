@@ -1,0 +1,3 @@
+pyspark>=3.5
+scikit-learn>=1.4
+# Spark engine also needs a Java 11/17 runtime on the machine.
